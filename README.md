@@ -9,7 +9,7 @@ In 2023 I moved into data science. I am now a data scientist on the enterprise A
 at NYU Langone Health, where I build and evaluate AI agents. That work is internal;
 this profile holds my personal and hackathon projects.
 
-I have an MS in Data Science from Drew University, where I also teach database
+I have a MS in Data Science from Drew University, where I also teach database
 management as an adjunct.
 
 ## Featured project: Pack It Up
